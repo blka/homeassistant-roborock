@@ -19,3 +19,20 @@ coverage.xml
 # Home Assistant configuration
 config/*
 !config/configuration.yaml
+.DS_Store
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# Editor / tooling
+.idea/
+.vscode/*.log
+
+# Local audit
+.repo-audit/
