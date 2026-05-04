@@ -1,5 +1,5 @@
-homeassistant==2023.7.3
+homeassistant==2026.1.0
 volutuous==0.13.1
 python-roborock>=2.19.0
-Pillow==10.0.0
+Pillow==12.2.0
 ruff==0.0.282
